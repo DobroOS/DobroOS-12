@@ -45,6 +45,6 @@
 
 ## 🚀 Как запустить
 
-### Способ 1: Просто открой сайт https://dobroos.github.io/DobroOS-12/windows.html
+### Способ 1: Просто открой сайт https://dobroos.github.io/DobroOS-12/windows4.html
 ### Способ 2: Скачать zip-архив или релиз и запустить html
 
