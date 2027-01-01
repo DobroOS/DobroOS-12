@@ -4,7 +4,7 @@
 
 # DobroOS
 
-**Version** `1H08` · **Build** `2026` · **Year** `2027` · **Status** `Stable` · **Author** `DobroOS (MrDobromir)`
+**Version** `1H09` · **Build** `2026` · **Year** `2027` · **Status** `Stable` · **Author** `DobroOS (MrDobromir)`
 
 ---
 
