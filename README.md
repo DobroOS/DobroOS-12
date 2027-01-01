@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMjAiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzRmOGNmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzdmNWFmMCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHg9IjQiIHk9IjQiIHdpZHRoPSI1NiIgaGVpZ2h0PSI1NiIgcng9IjE0IiBmaWxsPSJ1cmwoI2cpIi8+PHBhdGggZD0iTTMyIDE0IEMJMzIgMTQgMzggMjAgMzggMjggTDM4IDM4IEw0MiA0NCBMNDIgNDggTDM2IDQ0IEwyOCA0NCBMMjIgNDggTDIyIDQ0IEwyNiAzOCBMMjYgMjggQzI2IDIwIDMyIDE0IDMyIDE0IFoiIGZpbGw9IndoaXRlIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSIyNiIgcj0iMyIgZmlsbD0iIzRmOGNmZiIvPjwvc3ZnPg==" alt="DobroOS" />
+<img src="icon.png" alt="DobroOS" width="128" height="128" />
 
 # DobroOS
 
@@ -46,7 +46,7 @@
 
 ### 🌐 Меню Пуск
 
-- 🚀 **Иконка Пуска — ракета**
+- 🚀 **Иконка Пуска — ракета** (`icon.png`, 128×128)
 - 🔲 **Сетка или список** — выбери стиль отображения
 - 📰 **DobroOS News** — новости системы
 - 👤 **Профиль пользователя** — имя и аватар
@@ -58,13 +58,6 @@
 - 🌍 **Языки** — Русский / English
 - ⏰ **Формат времени** — 12 / 24 часа
 - 🔄 **Обновления** — проверка в настройках
-
-### 🤖 DobroAI (начиная с 1H09)
-
-- Модели: `DobroAI 1.0`, `1.0 Pro`, `1.1`, `1.1 Netera`
-- Иконка модели рядом с кнопкой «Отправить»
-- Автоматическая **проверка ПК** для неподходящих моделей
-- Понятный отчёт: ✅ запустится / ❌ не запустится
 
 ### 🛡️ Стабильность и безопасность
 
@@ -114,18 +107,6 @@
 - 🌍 **Язык** — RU / EN, применяется сразу
 - 🪟 **Glassmorphism** — настрой размытие панелей
 
-### DobroAI (начиная с 1H09)
-1. Открой чат ассистента.
-2. Рядом с кнопкой **«Отправить»** — иконка модели.
-3. Выбери модель из меню:
-   - `DobroAI 1.0`
-   - `DobroAI 1.0 Pro`
-   - `DobroAI 1.1`
-   - `DobroAI 1.1 Netera`
-4. Если модель не установлена — покажется её размер, требования и
-   кнопка **«Проверить ПК»**.
-5. Нажми **«Проверить ПК»** — получишь отчёт: ✅ запустится / ❌ не запустится.
-
 ### Ошибки
 Если что-то сломалось — появится красное уведомление со стектрейсом и
 ссылкой **«Сообщить об ошибке»** → открывает форму создания issue в
@@ -156,7 +137,6 @@
 
 - Проверка ПК носит рекомендательный характер (браузер не даёт точных данных о железе).
 - Часть функций из версий до **1H04** отсутствует в новых сборках.
-- Модели `DobroAI 1.1` и `1.1 Netera` требуют мощного ПК и устанавливаются отдельно.
 
 ---
 
@@ -182,9 +162,5 @@
 <div align="center">
 
 **Добро пожаловать в DobroOS — систему, которая живёт в браузере.** 🚀
-
-</div>
-
-**Добро пожаловать в DobroOS 12 — систему, которая живёт в браузере.** 💙
 
 </div>
