@@ -1,0 +1,16 @@
+{
+  "version": "1H10",
+  "releaseDate": "2025-04-01",
+  "title": "DobroOS 1H10",
+  "shortDesc": "DobroAI 1.5",
+  "changelog": [
+    "DobroAI 1.5 =",
+    "3 новые игры: Косынка, Пинг-понг, Крестики-нолики",
+    "3 новые темы: Glass, Neon, Matrix",
+    "Менеджер пакетов",
+    "Экспорт настроек в JSON",
+    "Синхронизация между устройствами",
+    "+5 новых обоев"
+  ],
+  "downloadUrl": "https://dobroos.github.io/windows10.html"
+}

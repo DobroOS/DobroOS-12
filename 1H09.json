@@ -1,0 +1,12 @@
+{
+  "version": "1H09",
+  "releaseDate": "2025-02-01",
+  "title": "DobroOS 1H09",
+  "shortDesc": "DobroAI 1.1",
+  "changelog": [
+    "DobroAI 1.1",
+    "Исправлен баг с загрузкой",
+    "Улучшена стабильность"
+  ],
+  "downloadUrl": "https://dobroos.github.io/windows9.html"
+}
