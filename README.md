@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://img.icons8.com/color/240/operating-system.png" alt="DobroOS 12" width="140" />
+<img src="favicon.svg" alt="DobroOS 12" width="120" />
 
 # 💻 DobroOS 12
 
-**Version** `1H08` · **Build** `2026` · **Year** `2027` · **Status** `Stable` · **Author** `DobroOS Team`
+**Version** `1H09` · **Build** `2025` · **Year** `2025` · **Status** `Stable` · **Author** `DobroOS Team`
 
 ---
 
@@ -96,7 +96,7 @@
 - **Свернуть / развернуть / закрыть** — кнопки в правом верхнем углу
 
 ### Панель задач
-- **Слева** — кнопка «Пуск» и быстрый запуск
+- **Слева** — кнопка «Пуск» (иконка **D**) и быстрый запуск
 - **Справа** — трей с часами и переключателем языка
 
 ### Настройки
