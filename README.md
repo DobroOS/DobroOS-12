@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="favicon.svg" alt="DobroOS 12" width="120" />
+<img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='120' height='120'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%234f8cff'/><stop offset='1' stop-color='%237f5af0'/></linearGradient></defs><rect x='4' y='4' width='56' height='56' rx='14' fill='url(%23g)'/><text x='32' y='45' font-family='Segoe UI,Arial,sans-serif' font-size='34' font-weight='700' fill='white' text-anchor='middle'>D</text></svg>" alt="DobroOS 12" />
 
-# 💻 DobroOS 12
+#  DobroOS
 
 **Version** `1H09` · **Build** `2025` · **Year** `2025` · **Status** `Stable` · **Author** `DobroOS Team`
 
@@ -10,7 +10,7 @@
 
 🌟 **Добро пожаловать в DobroOS!**
 
-*DobroOS 12 — это современная веб-операционная система, созданная с заботой о каждом пользователе.  
+*DobroOS — это современная веб-операционная система на языке html5, созданная с заботой о каждом пользователе.  
 Работает прямо в браузере, без установки!*
 
 </div>
