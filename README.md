@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icon.png" alt="DobroOS" width="128" height="128" />
+<img src="icon.svg" alt="DobroOS" width="128" height="128" />
 
 # DobroOS
 
