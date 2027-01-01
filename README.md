@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='120' height='120'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%234f8cff'/><stop offset='1' stop-color='%237f5af0'/></linearGradient></defs><rect x='4' y='4' width='56' height='56' rx='14' fill='url(%23g)'/><text x='32' y='45' font-family='Segoe UI,Arial,sans-serif' font-size='34' font-weight='700' fill='white' text-anchor='middle'>D</text></svg>" alt="DobroOS 12" />
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMjAiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzRmOGNmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzdmNWFmMCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHg9IjQiIHk9IjQiIHdpZHRoPSI1NiIgaGVpZ2h0PSI1NiIgcng9IjE0IiBmaWxsPSJ1cmwoI2cpIi8+PHBhdGggZD0iTTMyIDE0IEMJMzIgMTQgMzggMjAgMzggMjggTDM4IDM4IEw0MiA0NCBMNDIgNDggTDM2IDQ0IEwyOCA0NCBMMjIgNDggTDIyIDQ0IEwyNiAzOCBMMjYgMjggQzI2IDIwIDMyIDE0IDMyIDE0IFoiIGZpbGw9IndoaXRlIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSIyNiIgcj0iMyIgZmlsbD0iIzRmOGNmZiIvPjwvc3ZnPg==" alt="DobroOS" />
 
-#  DobroOS
+# DobroOS
 
-**Version** `1H09` · **Build** `2025` · **Year** `2025` · **Status** `Stable` · **Author** `DobroOS Team`
+**Version** `1H08` · **Build** `2026` · **Year** `2027` · **Status** `Stable` · **Author** `DobroOS (MrDobromir)`
 
 ---
 
@@ -46,6 +46,7 @@
 
 ### 🌐 Меню Пуск
 
+- 🚀 **Иконка Пуска — ракета**
 - 🔲 **Сетка или список** — выбери стиль отображения
 - 📰 **DobroOS News** — новости системы
 - 👤 **Профиль пользователя** — имя и аватар
@@ -57,6 +58,13 @@
 - 🌍 **Языки** — Русский / English
 - ⏰ **Формат времени** — 12 / 24 часа
 - 🔄 **Обновления** — проверка в настройках
+
+### 🤖 DobroAI (начиная с 1H09)
+
+- Модели: `DobroAI 1.0`, `1.0 Pro`, `1.1`, `1.1 Netera`
+- Иконка модели рядом с кнопкой «Отправить»
+- Автоматическая **проверка ПК** для неподходящих моделей
+- Понятный отчёт: ✅ запустится / ❌ не запустится
 
 ### 🛡️ Стабильность и безопасность
 
@@ -96,7 +104,7 @@
 - **Свернуть / развернуть / закрыть** — кнопки в правом верхнем углу
 
 ### Панель задач
-- **Слева** — кнопка «Пуск» (иконка **D**) и быстрый запуск
+- **Слева** — кнопка «Пуск» (иконка-ракета 🚀) и быстрый запуск
 - **Справа** — трей с часами и переключателем языка
 
 ### Настройки
@@ -172,6 +180,10 @@
 ---
 
 <div align="center">
+
+**Добро пожаловать в DobroOS — систему, которая живёт в браузере.** 🚀
+
+</div>
 
 **Добро пожаловать в DobroOS 12 — систему, которая живёт в браузере.** 💙
 
