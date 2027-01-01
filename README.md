@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="icon.png" alt="DobroOS" width="128" height="128" />
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJjYjY3ZCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE0YTM0MyIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHg9IjQiIHk9IjQiIHdpZHRoPSI1NiIgaGVpZ2h0PSI1NiIgcng9IjE0IiBmaWxsPSJ1cmwoI2cpIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSIzNCIgcj0iMTYiIGZpbGw9IndoaXRlIiBmaWxsLW9wYWNpdHk9IjAuMTUiLz48dGV4dCB4PSIzMiIgeT0iNDEiIGZvbnQtZmFtaWx5PSJTZWdvZSBVSSxBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RDwvdGV4dD48L3N2Zz4=" alt="DobroOS" />
 
 # DobroOS
 
@@ -46,7 +46,7 @@
 
 ### 🌐 Меню Пуск
 
-- 🚀 **Иконка Пуска — ракета** (`icon.png`, 128×128)
+- 🟢 **Иконка Пуска — зелёный градиент с буквой D**
 - 🔲 **Сетка или список** — выбери стиль отображения
 - 📰 **DobroOS News** — новости системы
 - 👤 **Профиль пользователя** — имя и аватар
@@ -70,8 +70,6 @@
 ## 🚀 Как запустить
 
 ### Способ 1 — открыть онлайн
-
-Просто перейди по ссылке:
 
 👉 **[https://dobroos.github.io/DobroOS-12/windows4.html](https://dobroos.github.io/DobroOS-12/windows4.html)**
 
@@ -97,7 +95,7 @@
 - **Свернуть / развернуть / закрыть** — кнопки в правом верхнем углу
 
 ### Панель задач
-- **Слева** — кнопка «Пуск» (иконка-ракета 🚀) и быстрый запуск
+- **Слева** — кнопка «Пуск» (иконка D) и быстрый запуск
 - **Справа** — трей с часами и переключателем языка
 
 ### Настройки
@@ -146,11 +144,6 @@
 
 👉 **[https://github.com/DobroOS/DobroOS-12/issues](https://github.com/DobroOS/DobroOS-12/issues)**
 
-Перед PR:
-- Проверь работу и в светлой, и в тёмной теме.
-- Добавь новые строки в обе локали.
-- Приложи описание изменений и, если нужно, скриншоты.
-
 ---
 
 ## 📄 Лицензия
@@ -161,6 +154,6 @@
 
 <div align="center">
 
-**Добро пожаловать в DobroOS — систему, которая живёт в браузере.** 🚀
+**Добро пожаловать в DobroOS — систему, которая живёт в браузере.** 💚
 
 </div>
